@@ -1,0 +1,6 @@
+{
+  "name": "Events By Nissi & Paul",
+  "description": "Boutique event styling, luxury tablescapes, wedding planning, and curated gift hampers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
